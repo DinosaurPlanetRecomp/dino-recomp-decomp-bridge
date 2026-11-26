@@ -3,34 +3,19 @@
 #ifndef _DLL_662_RECOMP_H
 #define _DLL_662_RECOMP_H
 
-#define dll_662_ctor __dll662_dll_662_ctor
-#define dll_662_dtor __dll662_dll_662_dtor
-#define dll_662_setup __dll662_dll_662_setup
-#define dll_662_control __dll662_dll_662_control
-#define dll_662_update __dll662_dll_662_update
-#define dll_662_print __dll662_dll_662_print
-#define dll_662_free __dll662_dll_662_free
-#define dll_662_get_model_flags __dll662_dll_662_get_model_flags
-#define dll_662_get_data_size __dll662_dll_662_get_data_size
-#define dll_662_func_FA8 __dll662_dll_662_func_FA8
-#define dll_662_func_1240 __dll662_dll_662_func_1240
-#define dll_662_func_1670 __dll662_dll_662_func_1670
-#define dll_662_func_1744 __dll662_dll_662_func_1744
-#define dll_662_func_1954 __dll662_dll_662_func_1954
-#define str_0 __dll662_str_0
-#define str_C __dll662_str_C
-#define rodata_C8 __dll662_rodata_C8
-#define rodata_CC __dll662_rodata_CC
-#define rodata_D0 __dll662_rodata_D0
-#define rodata_D4 __dll662_rodata_D4
-#define rodata_D8 __dll662_rodata_D8
-#define rodata_DC __dll662_rodata_DC
-#define rodata_E0 __dll662_rodata_E0
-#define rodata_E4 __dll662_rodata_E4
-#define rodata_E8 __dll662_rodata_E8
-#define rodata_EC __dll662_rodata_EC
-#define rodata_F0 __dll662_rodata_F0
-#define rodata_104 __dll662_rodata_104
-#define _data_0 __dll662__data_0
+#define DBEgg_ctor __dll662_DBEgg_ctor
+#define DBEgg_dtor __dll662_DBEgg_dtor
+#define DBEgg_obj_Setup __dll662_DBEgg_obj_Setup
+#define DBEgg_obj_Control __dll662_DBEgg_obj_Control
+#define DBEgg_obj_Update __dll662_DBEgg_obj_Update
+#define DBEgg_obj_Print __dll662_DBEgg_obj_Print
+#define DBEgg_obj_Free __dll662_DBEgg_obj_Free
+#define DBEgg_obj_GetModelFlags __dll662_DBEgg_obj_GetModelFlags
+#define DBEgg_obj_GetDataSize __dll662_DBEgg_obj_GetDataSize
+#define DBEgg_getRiverflowInfluence __dll662_DBEgg_getRiverflowInfluence
+#define DBEgg_depthCheck __dll662_DBEgg_depthCheck
+#define DBEgg_collect __dll662_DBEgg_collect
+#define DBEgg_init __dll662_DBEgg_init
+#define DBEgg_processObjMessages __dll662_DBEgg_processObjMessages
 
 #endif //_DLL_662_RECOMP_H

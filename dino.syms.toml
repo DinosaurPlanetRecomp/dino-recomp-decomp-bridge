@@ -13898,18 +13898,18 @@ relocs = [
 functions = [
     { name = "__dll319_fishingnet_ctor", vram = 0x81247050, size = 0xC },
     { name = "__dll319_fishingnet_dtor", vram = 0x8124705C, size = 0xC },
-    { name = "__dll319_fishingnet_setup", vram = 0x81247068, size = 0x44 },
-    { name = "__dll319_fishingnet_control", vram = 0x812470AC, size = 0xC },
-    { name = "__dll319_fishingnet_update", vram = 0x812470B8, size = 0xC },
-    { name = "__dll319_fishingnet_print", vram = 0x812470C4, size = 0x18 },
-    { name = "__dll319_fishingnet_free", vram = 0x812470DC, size = 0x10 },
-    { name = "__dll319_fishingnet_get_model_flags", vram = 0x812470EC, size = 0x10 },
-    { name = "__dll319_fishingnet_get_data_size", vram = 0x812470FC, size = 0x14 },
-    { name = "__dll319_fishingnet_set_visibility", vram = 0x81247110, size = 0x1C },
-    { name = "__dll319_fishingnet_draw", vram = 0x8124712C, size = 0x228 },
-    { name = "__dll319_fishingnet_get_transform", vram = 0x81247354, size = 0x34 },
-    { name = "__dll319_fishingnet_catch", vram = 0x81247388, size = 0x19C },
-    { name = "__dll319_fishingnet_func_4D4", vram = 0x81247524, size = 0x4C },
+    { name = "__dll319_fishingnet_obj_Setup", vram = 0x81247068, size = 0x44 },
+    { name = "__dll319_fishingnet_obj_Control", vram = 0x812470AC, size = 0xC },
+    { name = "__dll319_fishingnet_obj_Update", vram = 0x812470B8, size = 0xC },
+    { name = "__dll319_fishingnet_obj_Print", vram = 0x812470C4, size = 0x18 },
+    { name = "__dll319_fishingnet_obj_Free", vram = 0x812470DC, size = 0x10 },
+    { name = "__dll319_fishingnet_obj_GetModelFlags", vram = 0x812470EC, size = 0x10 },
+    { name = "__dll319_fishingnet_obj_GetDataSize", vram = 0x812470FC, size = 0x14 },
+    { name = "__dll319_fishingnet_SetVisibility", vram = 0x81247110, size = 0x1C },
+    { name = "__dll319_fishingnet_Draw", vram = 0x8124712C, size = 0x228 },
+    { name = "__dll319_fishingnet_GetTransform", vram = 0x81247354, size = 0x34 },
+    { name = "__dll319_fishingnet_State", vram = 0x81247388, size = 0x19C },
+    { name = "__dll319_fishingnet_Func4D4", vram = 0x81247524, size = 0x4C },
 ]
 
 [[section]]
@@ -25813,20 +25813,20 @@ relocs = [
 ]
 
 functions = [
-    { name = "__dll662_dll_662_ctor", vram = 0x813F503C, size = 0xC },
-    { name = "__dll662_dll_662_dtor", vram = 0x813F5048, size = 0xC },
-    { name = "__dll662_dll_662_setup", vram = 0x813F5054, size = 0x64 },
-    { name = "__dll662_dll_662_control", vram = 0x813F50B8, size = 0xCAC },
-    { name = "__dll662_dll_662_update", vram = 0x813F5D64, size = 0x1A8 },
-    { name = "__dll662_dll_662_print", vram = 0x813F5F0C, size = 0x74 },
-    { name = "__dll662_dll_662_free", vram = 0x813F5F80, size = 0x40 },
-    { name = "__dll662_dll_662_get_model_flags", vram = 0x813F5FC0, size = 0x10 },
-    { name = "__dll662_dll_662_get_data_size", vram = 0x813F5FD0, size = 0x14 },
-    { name = "__dll662_dll_662_func_FA8", vram = 0x813F5FE4, size = 0x298 },
-    { name = "__dll662_dll_662_func_1240", vram = 0x813F627C, size = 0x430 },
-    { name = "__dll662_dll_662_func_1670", vram = 0x813F66AC, size = 0xD4 },
-    { name = "__dll662_dll_662_func_1744", vram = 0x813F6780, size = 0x210 },
-    { name = "__dll662_dll_662_func_1954", vram = 0x813F6990, size = 0x1FC },
+    { name = "__dll662_DBEgg_ctor", vram = 0x813F503C, size = 0xC },
+    { name = "__dll662_DBEgg_dtor", vram = 0x813F5048, size = 0xC },
+    { name = "__dll662_DBEgg_obj_Setup", vram = 0x813F5054, size = 0x64 },
+    { name = "__dll662_DBEgg_obj_Control", vram = 0x813F50B8, size = 0xCAC },
+    { name = "__dll662_DBEgg_obj_Update", vram = 0x813F5D64, size = 0x1A8 },
+    { name = "__dll662_DBEgg_obj_Print", vram = 0x813F5F0C, size = 0x74 },
+    { name = "__dll662_DBEgg_obj_Free", vram = 0x813F5F80, size = 0x40 },
+    { name = "__dll662_DBEgg_obj_GetModelFlags", vram = 0x813F5FC0, size = 0x10 },
+    { name = "__dll662_DBEgg_obj_GetDataSize", vram = 0x813F5FD0, size = 0x14 },
+    { name = "__dll662_DBEgg_getRiverflowInfluence", vram = 0x813F5FE4, size = 0x298 },
+    { name = "__dll662_DBEgg_depthCheck", vram = 0x813F627C, size = 0x430 },
+    { name = "__dll662_DBEgg_collect", vram = 0x813F66AC, size = 0xD4 },
+    { name = "__dll662_DBEgg_init", vram = 0x813F6780, size = 0x210 },
+    { name = "__dll662_DBEgg_processObjMessages", vram = 0x813F6990, size = 0x1FC },
 ]
 
 [[section]]
@@ -26191,17 +26191,17 @@ relocs = [
 ]
 
 functions = [
-    { name = "__dll672_dll_672_ctor", vram = 0x8140303C, size = 0xC },
-    { name = "__dll672_dll_672_dtor", vram = 0x81403048, size = 0xC },
-    { name = "__dll672_dll_672_obj_Setup", vram = 0x81403054, size = 0x144 },
-    { name = "__dll672_dll_672_obj_Control", vram = 0x81403198, size = 0x5E8 },
-    { name = "__dll672_dll_672_obj_Update", vram = 0x81403780, size = 0xC },
-    { name = "__dll672_dll_672_obj_Print", vram = 0x8140378C, size = 0x68 },
-    { name = "__dll672_dll_672_obj_Free", vram = 0x814037F4, size = 0x68 },
-    { name = "__dll672_dll_672_obj_GetModelFlags", vram = 0x8140385C, size = 0x10 },
-    { name = "__dll672_dll_672_obj_GetDataSize", vram = 0x8140386C, size = 0x14 },
-    { name = "__dll672_dll_672_func_844", vram = 0x81403880, size = 0xE0 },
-    { name = "__dll672_dll_672_func_924", vram = 0x81403960, size = 0x51C },
+    { name = "__dll672_DBwater_ctor", vram = 0x8140303C, size = 0xC },
+    { name = "__dll672_DBwater_dtor", vram = 0x81403048, size = 0xC },
+    { name = "__dll672_DBwater_obj_Setup", vram = 0x81403054, size = 0x144 },
+    { name = "__dll672_DBwater_obj_Control", vram = 0x81403198, size = 0x5E8 },
+    { name = "__dll672_DBwater_obj_Update", vram = 0x81403780, size = 0xC },
+    { name = "__dll672_DBwater_obj_Print", vram = 0x8140378C, size = 0x68 },
+    { name = "__dll672_DBwater_obj_Free", vram = 0x814037F4, size = 0x68 },
+    { name = "__dll672_DBwater_obj_GetModelFlags", vram = 0x8140385C, size = 0x10 },
+    { name = "__dll672_DBwater_obj_GetDataSize", vram = 0x8140386C, size = 0x14 },
+    { name = "__dll672_DBwater_animateTexture", vram = 0x81403880, size = 0xE0 },
+    { name = "__dll672_DBwater_animateVertices", vram = 0x81403960, size = 0x51C },
 ]
 
 [[section]]
